@@ -4,7 +4,7 @@
    WHATSAPP_NUMBER: DDI + DDD + número, só dígitos.
    Exemplo: "5561991234567" (55 = Brasil, 61 = DDD de Brasília)
    ========================================================== */
-const WHATSAPP_NUMBER = "5561996801296"; // <- trocar pelo número real
+const WHATSAPP_NUMBER = "5561996801296";
 
 (function () {
   "use strict";
